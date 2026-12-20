@@ -1,0 +1,223 @@
+import { Author } from '../types';
+
+export const authors: Author[] = [
+  {
+    id: 'auth-1',
+    slug: 'elena-vance',
+    name: 'Elena Vance',
+    location: 'Edinburgh, Scotland',
+    primaryGenre: 'Fiction',
+    genres: ['Fiction', 'Mystery', 'History'],
+    bio: 'Novelist of atmospheric literary fiction exploring memory, astronomy, and forgotten archives.',
+    longBio:
+      'Elena Vance grew up among secondhand maps and brass instruments in Edinburgh before earning her degree in architectural history. Her novels blend luminous observational prose with slow-burning mystery, often set in coastal observatories, misty libraries, and vanishing European cities. She divides her time between Scotland and northern Italy.',
+    quote: 'Every book is a room left lit for someone who has not yet arrived.',
+    portraitUrl:
+      'https://images.pexels.com/photos/31480803/pexels-photo-31480803.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['North Sea Literary Prize', 'Bookora Gold Emblem 2025'],
+    socialHandle: '@elenavancewrites',
+    featured: true,
+    bornYear: 1984,
+  },
+  {
+    id: 'auth-2',
+    slug: 'marcus-chen',
+    name: 'Marcus Chen',
+    location: 'Kyoto & Seattle',
+    primaryGenre: 'Science Fiction',
+    genres: ['Science Fiction', 'Fantasy', 'Fiction'],
+    bio: 'Speculative storyteller celebrated for quiet, lyrical worlds shaped by cartography and tide.',
+    longBio:
+      'A former oceanographer turned novelist, Marcus Chen crafts speculative fiction where human tenderness anchors vast ecological futures. His work has been translated into seventeen languages and praised for replacing dystopian cynicism with wonder, craftsmanship, and emotional clarity.',
+    quote: 'We invent distant horizons only to understand the softness of home.',
+    portraitUrl:
+      'https://images.pexels.com/photos/30494318/pexels-photo-30494318.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Pacific Nebula Shortlist', 'Meridian Fiction Award'],
+    socialHandle: '@marcuschenbooks',
+    featured: true,
+    bornYear: 1988,
+  },
+  {
+    id: 'auth-3',
+    slug: 'camille-moreau',
+    name: 'Camille Moreau',
+    location: 'Lisbon, Portugal',
+    primaryGenre: 'Romance',
+    genres: ['Romance', 'Fiction'],
+    bio: 'Author of sun-drenched contemporary romances set along Mediterranean coastlines and village cafes.',
+    longBio:
+      'Camille Moreau spent her twenties restoring old ceramic tilework in Lisbon and southern France before publishing her debut novel. Her romances are treasured for sharp dialogue, slow-burning longing, rich culinary detail, and characters who grow brave enough to stay.',
+    quote: 'Tenderness is the quietest form of courage two people can share.',
+    portraitUrl:
+      'https://images.pexels.com/photos/10260754/pexels-photo-10260754.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Coastal Readers Choice', 'Golden Ribbon Romance Prize'],
+    socialHandle: '@camillemoreau',
+    featured: true,
+    bornYear: 1990,
+  },
+  {
+    id: 'auth-4',
+    slug: 'julian-thorne',
+    name: 'Julian Thorne',
+    location: 'Oxford, England',
+    primaryGenre: 'Mystery',
+    genres: ['Mystery', 'History', 'Fiction'],
+    bio: 'Master of dark academia mysteries woven with rare manuscripts, secret societies, and rain-soaked campuses.',
+    longBio:
+      'Before writing novels full-time, Julian Thorne catalogued seventeenth-century bindings at an Oxford college library. His intricately plotted mysteries turn the quiet rituals of scholarship into unforgettable late-night page-turners.',
+    quote: 'Archive dust holds more confessions than any courtroom.',
+    portraitUrl:
+      'https://images.pexels.com/photos/30494301/pexels-photo-30494301.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Silver Quill Crime Honor', 'Midnight Folio Prize'],
+    socialHandle: '@julianthorne',
+    featured: true,
+    bornYear: 1979,
+  },
+  {
+    id: 'auth-5',
+    slug: 'amara-okafor',
+    name: 'Amara Okafor',
+    location: 'London, England',
+    primaryGenre: 'Self-Development',
+    genres: ['Self-Development', 'Business', 'Education'],
+    bio: 'Design thinker and essayist exploring slow work, creative stillness, and purposeful habits.',
+    longBio:
+      'Amara Okafor advises independent publishers, architects, and founders on sustainable creative rhythms. Her bestselling nonfiction blends behavioral psychology with calm visual metaphors, inviting readers to trade frantic hustle for lasting craft.',
+    quote: 'Attention is the architecture of a meaningful life.',
+    portraitUrl:
+      'https://images.pexels.com/photos/9489768/pexels-photo-9489768.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Modern Essayist Fellowship', 'Bookora Nonfiction Pick'],
+    socialHandle: '@amaraokafor',
+    featured: true,
+    bornYear: 1986,
+  },
+  {
+    id: 'auth-6',
+    slug: 'sora-takahashi',
+    name: 'Sora Takahashi',
+    location: 'Kanazawa, Japan',
+    primaryGenre: 'Fantasy',
+    genres: ['Fantasy', 'Fiction', "Children's Books"],
+    bio: 'Creator of painterly folklore fantasies inspired by botanical printmaking and seasonal tea houses.',
+    longBio:
+      'Drawing from folk tales heard during childhood winters in Kanazawa, Sora Takahashi writes lush, sensory fantasy novels where spirits dwell inside paper lanterns, moss gardens, and forgotten teacups.',
+    quote: 'Wonder asks us only to slow down long enough to notice.',
+    portraitUrl:
+      'https://images.pexels.com/photos/35099228/pexels-photo-35099228.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Lantern Mythopoeic Prize', 'Illustrators Circle Selection'],
+    socialHandle: '@soratakahashi',
+    featured: true,
+    bornYear: 1991,
+  },
+  {
+    id: 'auth-7',
+    slug: 'mateo-silva',
+    name: 'Mateo Silva',
+    location: 'Buenos Aires, Argentina',
+    primaryGenre: 'History',
+    genres: ['History', 'Biography', 'Education'],
+    bio: 'Cultural historian recounting vanishing gardens, botanical explorers, and Atlantic trade routes.',
+    longBio:
+      'Mateo Silva writes narrative history that reads like sweeping cinema. Through letters, pressed herbarium sheets, and shipping manifests, he illuminates the ordinary dreamers who reshaped how we see the natural world.',
+    quote: 'History survives in the margins of notebooks people never meant to keep.',
+    portraitUrl:
+      'https://images.pexels.com/photos/30494316/pexels-photo-30494316.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Hemisphere History Prize', 'Botanical Press Honor'],
+    socialHandle: '@mateosilvahistory',
+    featured: false,
+    bornYear: 1976,
+  },
+  {
+    id: 'auth-8',
+    slug: 'clara-lindqvist',
+    name: 'Clara Lindqvist',
+    location: 'Gothenburg, Sweden',
+    primaryGenre: "Children's Books",
+    genres: ["Children's Books", 'Fantasy', 'Education'],
+    bio: 'Beloved author of gentle, wonder-filled tales for young readers and the grown-ups who read aloud.',
+    longBio:
+      'Clara Lindqvist trained as a woodblock printmaker before turning to children’s storytelling. Her books celebrate brave curiosity, forest wildlife, cozy winters, and friendships built over warm cinnamon bread.',
+    quote: 'A good story leaves muddy footprints across the imagination.',
+    portraitUrl:
+      'https://images.pexels.com/photos/27236814/pexels-photo-27236814.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Nordic Storybook Medal', 'Young Readers Laurel'],
+    socialHandle: '@claralindqvist',
+    featured: false,
+    bornYear: 1989,
+  },
+  {
+    id: 'auth-9',
+    slug: 'devon-brooks',
+    name: 'Devon Brooks',
+    location: 'Portland, USA',
+    primaryGenre: 'Business',
+    genres: ['Business', 'Self-Development', 'Biography'],
+    bio: 'Independent studio founder writing candid guides on small-batch craft, taste, and durable brands.',
+    longBio:
+      'After building two acclaimed independent print shops and mentoring over a hundred creative entrepreneurs, Devon Brooks distills practical business clarity free from jargon, spreadsheets overload, or empty buzzwords.',
+    quote: 'Small, patient excellence outlasts every loud shortcut.',
+    portraitUrl:
+      'https://images.pexels.com/photos/5715795/pexels-photo-5715795.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Independent Craft Book Award'],
+    socialHandle: '@devonbrooksstudio',
+    featured: false,
+    bornYear: 1982,
+  },
+  {
+    id: 'auth-10',
+    slug: 'nadia-al-mansoor',
+    name: 'Nadia Al-Mansoor',
+    location: 'Amman & Paris',
+    primaryGenre: 'Biography',
+    genres: ['Biography', 'History', 'Fiction'],
+    bio: 'Portraitist of overlooked architects, travelers, and pioneering women writers across centuries.',
+    longBio:
+      'With lyrical precision and archival rigor, Nadia Al-Mansoor resurrects remarkable lives once relegated to footnotes. Her biographies are widely celebrated for bringing warmth, humor, and immediacy to historical figures.',
+    quote: 'To tell a forgotten life honestly is to hand it a second sunrise.',
+    portraitUrl:
+      'https://images.pexels.com/photos/27236810/pexels-photo-27236810.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Mediterranean Biography Prize', 'Literary Portraits Honor'],
+    socialHandle: '@nadiaalmansoor',
+    featured: false,
+    bornYear: 1985,
+  },
+  {
+    id: 'auth-11',
+    slug: 'henrik-solberg',
+    name: 'Henrik Solberg',
+    location: 'Oslo, Norway',
+    primaryGenre: 'Fiction',
+    genres: ['Fiction', 'History', 'Biography'],
+    bio: 'Mountaineer and novelist capturing alpine solitude, endurance, and quiet brotherhood.',
+    longBio:
+      'Henrik Solberg spent fifteen years guiding expeditions above the Arctic Circle before writing his first book in a timber cabin outside Oslo. His prose is lean, atmospheric, and deeply attuned to weather and landscape.',
+    quote: 'Mountains do not ask for our hurry; they reward our presence.',
+    portraitUrl:
+      'https://images.pexels.com/photos/12446392/pexels-photo-12446392.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Alpine Literature Prize'],
+    socialHandle: '@henriksolberg',
+    featured: false,
+    bornYear: 1974,
+  },
+  {
+    id: 'auth-12',
+    slug: 'fiona-hart',
+    name: 'Fiona Hart',
+    location: 'Dublin, Ireland',
+    primaryGenre: 'Education',
+    genres: ['Education', 'Self-Development', 'History'],
+    bio: 'Educator and reading advocate exploring deep comprehension, notebook culture, and lifelong curiosity.',
+    longBio:
+      'Fiona Hart leads workshops for libraries, teachers, and curious readers around Europe. Her practical guides revive the tactile joy of annotating, questioning, and keeping lifelong commonplace books.',
+    quote: 'Reading slowly turns information into companionship.',
+    portraitUrl:
+      'https://images.pexels.com/photos/39567150/pexels-photo-39567150.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800',
+    awards: ['Civic Reading Honor'],
+    socialHandle: '@fionahartreads',
+    featured: false,
+    bornYear: 1983,
+  },
+];
+
+export const getAuthorById = (id: string) => authors.find((a) => a.id === id);
+export const getAuthorBySlug = (slug: string) => authors.find((a) => a.slug === slug);
